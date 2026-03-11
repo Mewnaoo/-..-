@@ -19,10 +19,6 @@ AddContent("TextButton", "มองทะลุ 👀",
 
 [[ loadstring(game:HttpGet("https://pastebin.com/raw/8mX3D6xp"))() ]])
 
-AddContent("TextButton", "วาปหาคน 🌊", 
-
-[[ loadstring(game:HttpGet("https://gist.githubusercontent.com/mewber/de2f65b1b408216461a73d7d2cee0057/raw/73d01cc9464fe61df1a6835c447df8e2e0571f53/Teleport"))() ]])
-
 AddContent("TextButton", "เพิ่มแสง 🌞", 
 
 [[ pcall(function()
@@ -208,7 +204,3 @@ if ToEnable.FullBright then
     Lighting.Outlines = true
 
 end ]])
-
-AddContent("TextButton", "ชิปล็อก 🔗", 
-
-[[ loadstring(game:HttpGet("https://gist.githubusercontent.com/mewber/d38dfdf9043d2f7b282128496ca14aae/raw/67de2e03868f7de4c0d6e261912a7eef21d25719/Lock"))() ]])
